@@ -1,1 +1,6 @@
-{ "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }] }
+{
+  "rewrites": [
+    { "source": "/assets/:file", "destination": "/:file" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
